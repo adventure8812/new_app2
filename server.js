@@ -21,7 +21,7 @@ function makeId() {
 app.post('/api/render', (req, res) => {
   const { markdown } = req.body || {};
   if (typeof markdown !== 'string') {
-    return res.status(400).json({ error: 'Please provide a "markdown" string.' });
+    return res.status(400).json({ error: 'Please provide a "markdown123" string.' });
   }
 
   try {
@@ -29,7 +29,7 @@ app.post('/api/render', (req, res) => {
     const html = marked(markdown);
     res.json({ html });
   } catch (e) {
-    res.status(500).json({ error: 'Unable to render content at this time.' });
+    res.status(500).json({ error: 'Unable to render2 content at this time.' });
   }
 });
 
