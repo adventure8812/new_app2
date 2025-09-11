@@ -1,0 +1,22 @@
+{
+  "name": "previewpad",
+  "version": "1.0.0",
+  "description": "PreviewPad is a lightweight web app for writing Markdown and instantly previewing the rendered HTML.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "marked": "0.3.6",
+    "jquery": "3.4.1"
+  },
+  "keywords": [
+    "markdown",
+    "preview",
+    "notes",
+    "html"
+  ],
+  "author": "",
+  "license": "MIT"
+}
