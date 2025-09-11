@@ -5,7 +5,7 @@ const marked = require('marked');
 const app = express();
 
 // Middleware
-app.use(express.json({ limit: '200kb' }));
+app.use(express.json({ limit: '300kb' }));
 app.use(express.urlencoded({ extended: false }));
 
 // Static assets
