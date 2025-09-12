@@ -17,8 +17,10 @@ function makeId() {
   return Math.random().toString(36).slice(2, 8);
 }
 
+
+
 // API: render Markdown to HTML (live preview)
-app.post('/api/render', (req, res) => {
+app.post('/api/renderer', (req, res) => {
   const { markdown } = req.body || {};
   if (typeof markdown !== 'string') {
     return res.status(400).json({ error: 'Please provide a "markdown123" string.' });
@@ -45,7 +47,7 @@ app.post('/api/notes', (req, res) => {
 });
 
 // Public page: view a shared note by id
-app.get('/n/:id', (req, res) => {
+app.get('/n1/:id', (req, res) => {
   const id = req.params.id;
   const md = notes.get(id);
   if (!md) {
