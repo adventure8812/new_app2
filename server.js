@@ -23,7 +23,7 @@ function makeId() {
 app.post('/api/renderer', (req, res) => {
   const { markdown } = req.body || {};
   if (typeof markdown !== 'string') {
-    return res.status(400).json({ error: 'Please provide a "markdown123" string.' });
+    return res.status(400).json({ error: 'Please provide a "markdown123456" string.' });
   }
 
   try {
