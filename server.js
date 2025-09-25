@@ -14,7 +14,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 // In-memory store for shared notes
 const notes = new Map();
 function makeId() {
-  return Math.random().toString(36).slice(2, 8);
+  return Math.random().toString(36).slice(4, 8);
 }
 
 
